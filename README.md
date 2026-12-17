@@ -141,3 +141,7 @@ Run `python -m unittest -b` and `python smoke_gui.py`. The GUI check requires a 
 The optional live generation script `live_demo.py` requires a separate clean working copy without an existing deepseek-demo directory and a path to a key file with one OpenRouter key. It uses paid requests. Inspect generated code before executing it. Run verification before using the script's --inspect mode, which sends the demo schema and row data to OpenRouter. Never use that test with private data.
 
 If tool calls fail, check Activity for the failing arguments and provider status. Check the full endpoint URL, model tool support, account credits and custom header JSON. For Windows paths use relative names with forward slashes. A stopped tool or connection cannot roll back committed changes.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
